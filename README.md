@@ -8,6 +8,9 @@ inpatient visits, ACS) in patients with atrial fibrillation.
 > that cannot be shared, and all cell outputs have been stripped. The code is
 > provided for transparency and reference only.
 
+This repository was derived from the original (private) repository created
+during the project, which also contains the dataset.
+
 ## Structure
 
 ```
