@@ -1,0 +1,26 @@
+# Data must never be committed
+data/
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.parquet
+*.feather
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.npy
+*.npz
+
+# Training artifacts
+catboost_info/
+mlruns/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
