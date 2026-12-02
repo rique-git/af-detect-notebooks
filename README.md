@@ -39,4 +39,6 @@ jupyter lab
 
 ## License
 
-Apache License 2.0. See [LICENSE](LICENSE).
+All rights reserved. This code is shared for reference only; it may not be
+reused, modified or redistributed without permission. Contributions are not
+accepted. See [LICENSE](LICENSE).
